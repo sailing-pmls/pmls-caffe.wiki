@@ -1,9 +1,9 @@
 Poseidon is a scalable open-source framework for large-scale distributed deep learning on CPU/GPU clusters. It is initially released in July 2015 along with PetuumV1.1 as an app under the Bosen parameter server.
 
 ## News
-(New) CUDA 7.5 and cudnn R3 is supported!
+(New) CUDA 7.5 and cudnn R3 are supported!
 
-(New) New updates on the perfomance of accelerating the training of AlexNet and GoogLeNet!
+(New) New updates on the performance of accelerating the training of AlexNet and GoogLeNet!
 
 Multi-GPU training and cuDNN R2 are now supported!
 
