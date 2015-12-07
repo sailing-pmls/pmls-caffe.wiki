@@ -192,7 +192,7 @@ We will frequently update this section for the latest performance we achieved.
 
 * **Environment**: The throughput is measured on a distributed GPU cluster, every node of which is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
-* **Setting**: See the net [prototxt](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/examples/imagenet/train_imagenet.sh). 
+* **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/imagenet/train_imagenet.sh). 
 
 ### Throughput
 The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported.
@@ -213,7 +213,7 @@ The following figures show how the validation error decreases along with trainin
 
 * **Environment**: The throughput is measured on a distributed GPU cluster, every node of which is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
-* **Setting**: See the net [prototxt](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/sailinglab/petuum-yarn/blob/develop/app/caffe/examples/imagenet/train_imagenet.sh). 
+* **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/train_test.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/quick_solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/googlenet/train_googlenet.sh). 
 
 ### Throughput
 The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe.
