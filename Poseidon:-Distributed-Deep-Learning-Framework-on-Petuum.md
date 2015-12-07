@@ -14,7 +14,7 @@ We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. 
 <!---
 The Caffe app can be found in `bosen/app/caffe/`. From this point on, all instructions will assume you are in `bosen/app/caffe/`, and that you have **already completed the [[Petuum setup instructions|Installation]]**.
 -->
-First of all, you need to install the third party pre-requisites for the **Bösen** parameter server. Run the following command lines under the poseidon folder:
+First of all, you need to install the third party pre-requisites for the Bösen parameter server. Run the following command lines under the poseidon folder:
 
     sudo apt-get -y install g++ make python-dev libxml2-dev libxslt-dev git zlibc zlib1g zlib1g-dev libbz2-1.0 libbz2-dev
     git clone https://github.com/petuum/third_party.git
