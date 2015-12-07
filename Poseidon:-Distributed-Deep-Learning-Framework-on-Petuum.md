@@ -8,7 +8,7 @@ Poseidon is a scalable open-source framework for large-scale distributed deep le
 Multi-GPU training and cuDNN R2 are now supported!
 
 ## Pre-requisites
-We have tested Poseidon on GCC v4.7, v4.8, Cuda v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using Cuda v7.5 and cuDNN v3.
+We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
 
 # Installation
 <!---
