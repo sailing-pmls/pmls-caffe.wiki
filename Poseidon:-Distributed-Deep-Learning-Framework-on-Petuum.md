@@ -41,7 +41,7 @@ After setting up the Caffe prerequisites, create the Caffe configuration file:
 
 You may want to configure `Makefile.config` for your environment; see the instructions inside the file for details. By default, `Makefile.config` assumes that GPU support is available; CPU-only users will need to modify it. Finally, build Caffe using
 
-    make all -j 4
+    make all -j4
 
 See this [[section|CNN:-Caffe-on-Petuum#performance]] for performance numbers.
 
