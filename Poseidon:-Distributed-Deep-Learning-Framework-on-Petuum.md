@@ -20,6 +20,7 @@ First of all, you need to install the third party pre-requisites for the Bösen 
     git clone https://github.com/petuum/third_party.git
     cd third_party
     make -j2
+    cd ..
 
 
 Poseidon uses a specialized version of Bösen, which you first compile using:
