@@ -47,6 +47,26 @@ See this [[section|CNN:-Caffe-on-Petuum#performance]] for performance numbers.
 
 **Note: There is an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
+# Very important: Setting up password-less SSH authentication
+
+Petuum uses `ssh` (and `mpirun`, which invokes `ssh`) to coordinate tasks on different machines, **even if you are only using a single machine**. This requires password-less key-based authentication on all machines you are going to use (Petuum will fail if a password prompt appears).
+
+If you don't already have an SSH key, generate one via
+
+```
+ssh-keygen
+```
+
+You'll then need to add your public key to each machine, by appending your public key file `~/.ssh/id_rsa.pub` to `~/.ssh/authorized_keys` on each machine. If your home directory is on a shared filesystem visible to all machines, then simply run
+
+```
+cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+```
+
+If the machines do not have a shared filesystem, you need to upload your public key to each machine, and the append it as described above.
+
+**Note:** Password-less authentication can fail if `~/.ssh/authorized_keys` does not have the correct permissions. To fix this, run `chmod 600 ~/.ssh/authorized_keys`.
+
 # Data Preparation
 Data can be in different format, such as LevelDB or image files (**LMDB format is not currently supported**), which is specified in the model configuration files (see below for more details). We take the CIFAR-10 dataset for example.
 
