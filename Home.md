@@ -78,7 +78,7 @@ If the machines do not have a shared filesystem, you need to upload your public 
 **Note:** Password-less authentication can fail if `~/.ssh/authorized_keys` does not have the correct permissions. To fix this, run `chmod 600 ~/.ssh/authorized_keys`.
 
 # Data Preparation
-Data can be in different format, such as LevelDB or image files (**LMDB format is not currently supported**), which is specified in the model configuration files (see below for more details). We take the CIFAR-10 dataset for example.
+Data can be in different format, such as LevelDB, LMDB or image files, which is specified in the model configuration files (see below for more details). We take the CIFAR-10 dataset for example.
 
 Caffe has already provided scripts for downloading and converting CIFAR-10 data. Simply run the following commands:
 
