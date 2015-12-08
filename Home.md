@@ -16,7 +16,7 @@ We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. 
 <!---
 The Caffe app can be found in `bosen/app/caffe/`. From this point on, all instructions will assume you are in `bosen/app/caffe/`, and that you have **already completed the [[Petuum setup instructions|Installation]]**.
 -->
-First of all, you need to install the third party pre-requisites for the Bösen parameter server. Run the following command lines under the poseidon folder:
+First of all, you need to install third party pre-requisites. Run the following command lines under the poseidon folder:
 
     sudo apt-get -y install g++ make python-dev libxml2-dev libxslt-dev git zlibc zlib1g zlib1g-dev libbz2-1.0 libbz2-dev
     git clone https://github.com/petuum/third_party.git
@@ -25,13 +25,13 @@ First of all, you need to install the third party pre-requisites for the Bösen 
     cd ..
 
 
-Poseidon uses a specialized version of Bösen, which you first compile using:
+Next, compile the Bösen key-value store, which enables distributed multi-machine support in Caffe:
 
     cd ps
     make
     cd ..
 
-Next, you need to install the [[Caffe prerequisites|http://caffe.berkeleyvision.org/installation.html]]. If you are using Ubuntu 14.04, we have provided a script to do so:
+Now, we are ready to compile Caffe. Install the [[Caffe prerequisites|http://caffe.berkeleyvision.org/installation.html]]. If you are using Ubuntu 14.04, we have provided a script to do so:
     
     sh scripts/setup_third_party.sh
 
@@ -47,7 +47,7 @@ You may want to configure `Makefile.config` for your environment; see the instru
 
 See this [[section|https://github.com/petuum/poseidon/wiki/Poseidon:-Distributed-Deep-Learning-Framework-on-Petuum#performance]] for performance numbers.
 
-**Note: There is an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
+**Note: Some users may encounter an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
 # Very important: Setting up password-less SSH authentication
 
