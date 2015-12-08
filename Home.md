@@ -1,4 +1,4 @@
-Poseidon is a scalable open-source framework for large-scale distributed deep learning on CPU/GPU clusters. Initially released in July 2015 along with Petuum v1.0 as an application under the **Bösen** parameter server, we are now releasing it as a stand-alone application for users who are primarily interested in deep learning.
+Poseidon is a scalable open-source framework for large-scale distributed deep learning on CPU/GPU clusters. Initially released on January 2015 along with Petuum v1.0 as an application under the **Bösen** parameter server, we are now releasing it as a stand-alone application for users who are primarily interested in deep learning.
 
 **If you are coming from the main Petuum wiki, please note that Poseidon is installed separately from the other Petuum applications. Do continue to follow this wiki for instructions.**
 
