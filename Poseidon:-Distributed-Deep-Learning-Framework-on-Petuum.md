@@ -207,7 +207,7 @@ The system enables SVB for synchronization of fully-connected layers (by setting
 # Performance
 We will frequently update this section for the latest performance we achieved.
 
-## AlexNet (Distributed GPU Training)
+## AlexNet on ILSVRC 2012 (Distributed GPU Training)
 
 * **Objective**: We train the [AlexNet](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks) using ILSVRC 2012 Dataset.
 
@@ -228,7 +228,7 @@ The following figures show how the validation error decreases along with trainin
 
 <img src="https://farm6.staticflickr.com/5783/23566639776_d0b1fa2cfe_b.jpg" height="300"> 
 
-## GoogLeNet (Distributed GPU Training)
+## GoogLeNet on ILSVRC 2012 (Distributed GPU Training)
 
 * **Objective**: We train the [GoogLeNet](http://arxiv.org/pdf/1409.4842.pdf) using ILSVRC 2012 Dataset.
 
