@@ -43,7 +43,7 @@ You may want to configure `Makefile.config` for your environment; see the instru
 
     make all -j4
 
-See this [[section|CNN:-Caffe-on-Petuum#performance]] for performance numbers.
+See this [[section|https://github.com/petuum/poseidon/wiki/Poseidon:-Distributed-Deep-Learning-Framework-on-Petuum#performance]] for performance numbers.
 
 **Note: There is an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
