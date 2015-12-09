@@ -259,7 +259,7 @@ When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achie
 
 ## ImageNet 22K (Distributed GPU Training)
 
-* **Objective and dataset**: We train a CNN using all available images in ImageNet, including 14,197,087 labeled images from 21,841 categories. We randomly split the whole set into two parts, and use the first 7.1 million of images for training and remained for test. The whole data size is about 3.2T with 1.6T of training and 1.6T as test.
+* **Objective and dataset**: We train a CNN using all available images in ImageNet, including 14,197,087 labeled images from 21,841 categories. We randomly split the whole set into two parts, and use the first 7.1 million of images for training and remained for test. The whole data size is about 3.2Tb with 1.6Tb of training and 1.6Tb as test.
 
 * **Environment**: We train the CNN with fully data-parallelism on a GPU cluster with 8 nodes, of which every node is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
