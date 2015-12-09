@@ -129,7 +129,7 @@ Training a Neural Network involves several configuration files. Some examples ha
   - Some system parameters are specified in the script:
     * `solver`: (absolute) path of the solver configuration file.
     * `num_table_threads`: equal to the number of worker threads per client + 1 (*currently does not support multiple GPU on single machine, so set to `1` if using GPU.* Will support multi-GPU per single machine soon.)
-    * `table_staleness`: staleness of parameter server tables
+    * `table_staleness`: staleness of parameter server tables (suggest value: 0)
     * `num_rows_per_table`: number of rows per ps table. It is related to table partition in the parameter server. Simply set it to `1` if the model size is not too big (e.g. #param <= 250M). 
     * `svb`: true to use sufficient vector broadcast (SVB, can reduce communication cost of fully-connected layers. Not recommended for small NN).
   - Replace `POSEIDON_ROOT` according to your setting.
@@ -259,9 +259,19 @@ When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achie
 
 ## ImageNet 22K (Distributed GPU Training)
 
+* **Objective and dataset**: We train a CNN using all available images in ImageNet, including 14,197,087 labeled images from 21,841 categories. We randomly split the whole set into two parts, and use the first 7.1 million of images for training and remained for test. The whole data size is about 3.2T with 1.6T of training and 1.6T as test.
+
+* **Environment**: We train the CNN with fully data-parallelism on a GPU cluster with 8 nodes, of which every node is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
+
+* **Settings**: The network and solve configurations will be released soon. 
+
+### Convergence
+
+When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achieve 50% top-1 accuracy, and less than 75 hours to achieves 57% top-1 accuracy, and finally achieve 67.1% top-1 accuracy, enjoys about 4 times speedup compared to single machine Caffe, which usually takes 15- 20 days to converge, as shown in the following figures. 
+
 <!---
 # Tips and Tricks
 1. As CNNs are highly non-convex. In most cases, we suggest to set the staleness value to 0.
 
-2. If your bandwidth is limited, please turn on svb to enjoy the communication optimizaiton!
+2. If your bandwidth is limited, please turn on svb to enjoy the communication optimization!
 -->
