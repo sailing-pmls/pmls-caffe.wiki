@@ -263,13 +263,17 @@ When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achie
 
 * **Environment**: We train the CNN with fully data-parallelism on a GPU cluster with 8 nodes, of which every node is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
-* **Settings**: The network and solve configurations will be released soon. 
+* **Settings**: The network and solver configurations will be released soon. 
 
 ### Convergence
 
-When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achieve 50% top-1 accuracy, and less than 75 hours to achieves 57% top-1 accuracy, and finally achieve 67.1% top-1 accuracy, enjoys about 4 times speedup compared to single machine Caffe, which usually takes 15- 20 days to converge, as shown in the following figures. 
+The following table compares our result to those of previous work on ImageNet 22K, in terms of experimental settings, machine resources and training time used, and train/test accuracy.
+ 
 
 <!---
+Note that at this point complete fair comparison between different framework is not possible because the experiment protocol of ImageNet 22K is not standardized, all the source codes are not fully available yet, and large variations exist in system configurations, models, and implementation details.
+However, it is clear that Poseidon achieves a competitive test accuracy 23.7% with the state-of-the-arts with shorter training time and less machine resources.
+Compared to Microsoft Adam, we only use 30% training time and 13% machines to achieve 23.7% accuracy with a same sized model.
 # Tips and Tricks
 1. As CNNs are highly non-convex. In most cases, we suggest to set the staleness value to 0.
 
