@@ -267,7 +267,7 @@ When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achie
 
 ### Convergence
 
-The following table compares our result to those of previous work on ImageNet 22K, in terms of experimental settings, machine resources and training time used, and train/test accuracy.
+The following table compares our result to those of previous work on ImageNet 22K, in terms of experimental settings, machine resources, training time used, and train/test accuracy. It's worth mentioning that the prediction performance primarily depends on what kind of CNN structure you choose, thus could be substantially improved if choosing a different or improved model. 
  
 | Framework|Data (train/test)| # machines/cores| Time | Train accuracy | Test accuracy|
 | :---:|:---:| :---:|:---:|:---:| :---:|
