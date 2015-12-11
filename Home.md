@@ -11,6 +11,21 @@ Poseidon builds upon the Caffe framework (http://caffe.berkeleyvision.org/), and
 
 Multi-GPU training and cuDNN R2 are now supported!
 
+## Development History
+
+* **January 2015**: First release
+    * Along with Petuum v1.0
+    * Distributed CPU support
+    * The first parameter server based distributed CNN
+* **July 2015**: GPU support 
+    * Along with Petuum v1.1
+    * Distributed and multi-GPU support
+    * More optimization on communication and scheduling
+    * More advanced features in DL
+* **December 2015**: Poseidon 
+    * Refactor into a standalone repository as Poseidon
+
+
 ## Pre-requisites
 We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
 
