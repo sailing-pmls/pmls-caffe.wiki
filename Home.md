@@ -241,7 +241,7 @@ We will frequently update this section for the latest performance we achieved.
 * **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/imagenet/train_imagenet.sh). 
 
 ### Throughput
-The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. 
+The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
 
 <img src="https://farm1.staticflickr.com/655/23652620546_735317807d_b.jpg" height="300"> 
 
@@ -262,7 +262,7 @@ The following figures show how the validation error decreases along with trainin
 * **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/train_test.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/quick_solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/googlenet/train_googlenet.sh). 
 
 ### Throughput
-The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe.
+The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
 
 <img src="https://farm1.staticflickr.com/568/23652620196_1bd337102f_b.jpg" height="300">
 
