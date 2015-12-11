@@ -243,7 +243,7 @@ We will frequently update this section for the latest performance we achieved.
 ### Throughput
 The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. 
 
-<img src="https://farm6.staticflickr.com/5735/23652384906_164689d964_b.jpg" height="300"> 
+<img src="https://farm1.staticflickr.com/655/23652620546_735317807d_b.jpg" height="300"> 
 
 ### Convergence
 
@@ -264,7 +264,7 @@ The following figures show how the validation error decreases along with trainin
 ### Throughput
 The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe.
 
-<img src="https://farm1.staticflickr.com/614/23051413193_17210c5e61_b.jpg" height="300">
+<img src="https://farm1.staticflickr.com/568/23652620196_1bd337102f_b.jpg" height="300">
 
 ### Convergence
 
