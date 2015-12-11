@@ -241,9 +241,9 @@ We will frequently update this section for the latest performance we achieved.
 * **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/imagenet/train_imagenet.sh). 
 
 ### Throughput
-The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported.
+The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. 
 
-<img src="https://farm6.staticflickr.com/5739/23592668185_dc277c7c5a_b.jpg" height="300"> 
+<img src="https://farm6.staticflickr.com/5735/23652384906_164689d964_b.jpg" height="300"> 
 
 ### Convergence
 
@@ -264,7 +264,7 @@ The following figures show how the validation error decreases along with trainin
 ### Throughput
 The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe.
 
-<img src="https://farm1.staticflickr.com/726/23224762959_bb887b26e4_b.jpg" height="300">
+<img src="https://farm1.staticflickr.com/614/23051413193_17210c5e61_b.jpg" height="300">
 
 ### Convergence
 
