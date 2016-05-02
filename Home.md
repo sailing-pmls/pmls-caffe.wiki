@@ -103,7 +103,7 @@ Compared to Microsoft Adam, we only use 30% training time and 13% machines to ac
 ## Pre-requisites
 We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
 
-# Installation
+# Poseidon Tutorial: Installation
 <!---
 The Caffe app can be found in `bosen/app/caffe/`. From this point on, all instructions will assume you are in `bosen/app/caffe/`, and that you have **already completed the [[Petuum setup instructions|Installation]]**.
 -->
