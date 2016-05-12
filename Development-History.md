@@ -1,5 +1,3 @@
-# Development History
-
 * **January 2015**: First release
     * Along with Petuum v1.0
     * Distributed CPU support
