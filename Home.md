@@ -85,20 +85,6 @@ Compared to Microsoft Adam, we only use 30% training time and 13% machines to ac
 2. If your bandwidth is limited, please turn on svb to enjoy the communication optimization!
 -->
 
-## Development History
-
-* **January 2015**: First release
-    * Along with Petuum v1.0
-    * Distributed CPU support
-    * The first parameter server based distributed CNN
-* **July 2015**: GPU support 
-    * Along with Petuum v1.1
-    * Distributed and multi-GPU support
-    * More optimization on communication and scheduling
-    * More advanced features in DL
-* **December 2015**: Poseidon 
-    * Refactor into a standalone repository as Poseidon
-
 # Data Preparation
 Data can be in different format, such as LevelDB, LMDB or image files, which is specified in the model configuration files (see below for more details). We take the CIFAR-10 dataset for example.
 
