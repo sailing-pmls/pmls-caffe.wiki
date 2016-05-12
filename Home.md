@@ -1,4 +1,4 @@
-# Introduction
+# Welcome
 
 Poseidon is a scalable open-source framework for large-scale distributed deep learning on CPU/GPU clusters. 
 Poseidon enjoys speedups from the communication and bandwidth management features of Bösen, and further exploits sufficient factor compression for efficient inter-machine synchronization. Poseidon retains the familiar Caffe interfaces, so experienced Caffe users can get started with little effort. Initially released on January 2015 along with Petuum v1.0 as an application under the **Bösen** parameter server, we are now refactoring it as a stand-alone application for users who are primarily interested in deep learning. 
