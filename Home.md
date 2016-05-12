@@ -1,11 +1,7 @@
 # Welcome
 
 Poseidon is a scalable open-source framework for large-scale distributed deep learning on CPU/GPU clusters. 
-Poseidon enjoys speedups from the communication and bandwidth management features of Bösen, and further exploits sufficient factor compression for efficient inter-machine synchronization. Poseidon retains the familiar Caffe interfaces, so experienced Caffe users can get started with little effort. Initially released on January 2015 along with Petuum v1.0 as an application under the **Bösen** parameter server, we are now refactoring it as a stand-alone application for users who are primarily interested in deep learning. 
-
-We also disclosed the system architecture of Poseidon and several distributing strategies for fast parallelization of deep learning in the following arXiv paper:
-
-Hao Zhang, Zhiting Hu, Jinliang Wei, Pengtao Xie, Gunhee Kim, Qirong Ho, Eric Xing. [Poseidon: A System Architecture for Efficient GPU-based Deep Learning on Multiple Machines](http://arxiv.org/abs/1512.06216). In arXiv, 2015. 
+Initially released on January 2015 along with Petuum v1.0 as an application under the **Bösen** parameter server, we are now refactoring it as a stand-alone application for users who are primarily interested in deep learning. 
 
 **If you are coming from the main Petuum wiki, please note that Poseidon is installed separately from the other Petuum applications. Do continue to follow this wiki for instructions.**
 
@@ -16,6 +12,18 @@ Poseidon builds upon the Caffe framework (http://caffe.berkeleyvision.org/), and
 
 (New) New updates on the performance of accelerating the training of AlexNet and GoogLeNet!
 
+
+# Overview
+Poseidon is a scalable system architecture as a general purpose solution for any single-machine DL framework to be efficiently distributed on GPU clusters with commodity Ethernet, by leveraging the Petuum
+framework [28] as well as three components: (i) a three-level hybrid architecture that allows Poseidon to support both CPU-only clusters as well as GPU-equipped clusters, as the following figure shows; (ii) a distributed wait-free backpropagation (DWBP) algorithm to improve GPU utilization and to balance communication, and (iii) a dedicated structure-aware communication protocol (SACP) to minimize communication overheads.
+
+
+
+Poseidon enjoys speedups from the communication and bandwidth management features of Bösen, and further exploits sufficient factor compression for efficient inter-machine synchronization. Poseidon retains the familiar Caffe interfaces, so experienced Caffe users can get started with little effort.
+
+We also disclosed the system architecture of Poseidon and several distributing strategies for fast parallelization of deep learning in the following arXiv paper:
+
+Hao Zhang, Zhiting Hu, Jinliang Wei, Pengtao Xie, Gunhee Kim, Qirong Ho, Eric Xing. [Poseidon: A System Architecture for Efficient GPU-based Deep Learning on Multiple Machines](http://arxiv.org/abs/1512.06216). In arXiv, 2015. 
 
 # Performance at a Glance
 
