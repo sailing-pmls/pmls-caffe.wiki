@@ -6,6 +6,7 @@ The Caffe app can be found in `bosen/app/caffe/`. From this point on, all instru
 ## Pre-requisites
 We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
 
+**Note: Some users may encounter an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
 ## Installation Procedures
 Download Poseidon by running the following commands:
@@ -44,7 +45,6 @@ You may want to configure `Makefile.config` for your environment; see the instru
 
 See this [[section|https://github.com/petuum/poseidon/wiki/Poseidon:-Distributed-Deep-Learning-Framework-on-Petuum#performance]] for performance numbers.
 
-**Note: Some users may encounter an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
 # Very important: Setting up password-less SSH authentication
 
