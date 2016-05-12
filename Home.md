@@ -12,6 +12,12 @@ Poseidon builds upon the Caffe framework (http://caffe.berkeleyvision.org/), and
 
 (New) New updates on the performance of accelerating the training of AlexNet and GoogLeNet!
 
+# Quick Start
+
+We provide a quick start script to help you try Poseidon! 
+
+If you have trouble using the quick start script, check our detailed [installation guide](https://github.com/petuum/poseidon/wiki/Installation-Guide).
+After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Distributed-Learning-of-Neural-Networks:-Setup-Guide) for you to setup your neural network models and start your training on clusters or on multiple GPUs!
 
 # Overview
 Poseidon is a scalable system architecture as a general purpose solution for any single-machine DL framework to be efficiently distributed on GPU clusters with commodity Ethernet, by leveraging the Petuum
@@ -21,7 +27,7 @@ framework [28] as well as three components: (i) a three-level hybrid architectur
 
 Poseidon enjoys speedups from the communication and bandwidth management features of Bösen, and further exploits sufficient factor compression for efficient inter-machine synchronization. Poseidon retains the familiar Caffe interfaces, so experienced Caffe users can get started with little effort.
 
-We also disclosed the system architecture of Poseidon and several distributing strategies for fast parallelization of deep learning in the following arXiv paper:
+We disclose the system architecture of Poseidon and several distributing strategies for fast parallelization of deep learning in the following arXiv paper:
 
 Hao Zhang, Zhiting Hu, Jinliang Wei, Pengtao Xie, Gunhee Kim, Qirong Ho, Eric Xing. [Poseidon: A System Architecture for Efficient GPU-based Deep Learning on Multiple Machines](http://arxiv.org/abs/1512.06216). In arXiv, 2015. 
 
