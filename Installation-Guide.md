@@ -43,10 +43,7 @@ You may want to configure `Makefile.config` for your environment; see the instru
 
     make all -j4
 
-See this [[section|https://github.com/petuum/poseidon/wiki/Poseidon:-Distributed-Deep-Learning-Framework-on-Petuum#performance]] for performance numbers.
-
-
-# Very important: Setting up password-less SSH authentication
+## Very important: Setting up password-less SSH authentication
 
 Petuum uses `ssh` (and `mpirun`, which invokes `ssh`) to coordinate tasks on different machines, **even if you are only using a single machine**. This requires password-less key-based authentication on all machines you are going to use (Petuum will fail if a password prompt appears).
 
