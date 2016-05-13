@@ -63,4 +63,4 @@ If the machines do not have a shared filesystem, you need to upload your public 
 
 **Note:** Password-less authentication can fail if `~/.ssh/authorized_keys` does not have the correct permissions. To fix this, run `chmod 600 ~/.ssh/authorized_keys`.
 
-Now you are ready, you may refer to the [setup guide](https://github.com/petuum/poseidon/wiki/setup_guide) or the [performance report](https://github.com/petuum/poseidon/wiki/performance_report) for the next step. 
+Now you are ready, you may refer to the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) or the [performance report](https://github.com/petuum/poseidon/wiki/performance_report) for the next step. 
