@@ -15,10 +15,10 @@ Poseidon builds upon the Caffe framework (http://caffe.berkeleyvision.org/), and
 # Quick Start
 
 We provide a [quick start script](https://github.com/petuum/poseidon/blob/master/install.sh) to help you try Poseidon! This script will automatically clone the Poseidon project from Github and install it on your machine.
-After installation, follow the [setup guide](https://github.com/petuum/poseidon/wiki/Distributed-Learning-of-Neural-Networks:-Setup-Guide) to setup your model and training!
+After installation, follow the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) to setup your model and training!
 
 If you have trouble using the quick start script, check our detailed [installation guide](https://github.com/petuum/poseidon/wiki/Installation-Guide).
-After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Distributed-Learning-of-Neural-Networks:-Setup-Guide) for you to setup your neural network models and start your training on clusters or on multiple GPUs!
+After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) for you to setup your neural network models and start your training on clusters or on multiple GPUs!
 
 # Overview
 Poseidon is a scalable system architecture as a general purpose solution for any single-machine DL framework to be efficiently distributed on GPU clusters with commodity Ethernet, by leveraging the Petuum
