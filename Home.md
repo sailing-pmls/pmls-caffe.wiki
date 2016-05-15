@@ -20,6 +20,8 @@ After installation, follow the [setup guide](https://github.com/petuum/poseidon/
 If you have trouble using the quick start script, check our detailed [installation guide](https://github.com/petuum/poseidon/wiki/Installation-Guide).
 After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) for you to setup your neural network models and start your training on clusters or on multiple GPUs!
 
+If you are a Docker user, we also have a [Poseidon image](https://hub.docker.com/r/zhisbug/poseidon/) on the Docker Hub. Check our instructions on how to use this Docker image!
+
 # Overview
 Poseidon is a scalable system architecture as a general purpose solution for any single-machine DL framework to be efficiently distributed on GPU clusters with commodity Ethernet, by leveraging the Petuum
 framework [28] as well as three components: (i) a three-level hybrid architecture that allows Poseidon to support both CPU-only clusters as well as GPU-equipped clusters, as the following figure shows; (ii) a distributed wait-free backpropagation (DWBP) algorithm to improve GPU utilization and to balance communication, and (iii) a dedicated structure-aware communication protocol (SACP) to minimize communication overheads.
