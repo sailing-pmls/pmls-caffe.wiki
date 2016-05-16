@@ -1,8 +1,8 @@
 # Poseidon Docker
 
-If you are a Docker user, we have also built an image for Poseidon and uploaded it to the Docker hub. Check our [Poseidon image](test url) in the Docker hub. 
+If you are a Docker user, we have also built an image for Poseidon and uploaded it to the Docker hub. Check our [Poseidon image](https://hub.docker.com/r/zhisbug/poseidon/) in the Docker hub. 
 
-The source code of this docker image could be found here: [Docker image source](test url2).
+The source code of this docker image could be found here: [Docker image source](https://github.com/petuum/poseidon/blob/master/docker/Dockerfile).
 
 ## Setup the Docker image
 
