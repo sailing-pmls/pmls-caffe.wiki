@@ -18,11 +18,11 @@ We provide a [quick start script](https://github.com/petuum/poseidon/blob/master
 After installation, follow the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) to setup your model and training!
 
 If you have trouble using the quick start script, check our detailed [installation guide](https://github.com/petuum/poseidon/wiki/Installation-Guide).
-After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) for you to setup your neural network models and start your training on clusters or on multiple GPUs!
+After installation, please check the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) for you to setup your neural network models and start your training on clusters or on multiple GPUs.
 
 # Docker 
 
-If you are a Docker user, we also have a [Poseidon image](https://hub.docker.com/r/zhisbug/poseidon/) on the Docker Hub. Check our instructions on [how to run Poseidon inside Docker](https://github.com/petuum/poseidon/wiki/Running-Poseidon-on-Docker)!
+If you are a Docker user, we also have a [Poseidon image](https://hub.docker.com/r/zhisbug/poseidon/) on the Docker Hub. Check our instructions on [how to run Poseidon inside Docker](https://github.com/petuum/poseidon/wiki/Running-Poseidon-on-Docker).
 
 # Overview
 Poseidon is a scalable system architecture as a general purpose solution for any single-machine DL framework to be efficiently distributed on GPU clusters with commodity Ethernet, by leveraging the Petuum
