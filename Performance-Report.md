@@ -1,5 +1,4 @@
 # Performance
-We will frequently update this section for the latest performance we achieved.
 
 ## AlexNet on ILSVRC 2012 (Distributed GPU Training)
 
@@ -7,16 +6,16 @@ We will frequently update this section for the latest performance we achieved.
 
 * **Environment**: The throughput is measured on a distributed GPU cluster, every node of which is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
-* **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/imagenet/train_imagenet.sh). 
+* **Setting**: See the net [prototxt](https://github.com/sailing-pmls/pmls-caffe/blob/master/models/bvlc_alexnet/train_val.prototxt) and [solver](https://github.com/sailing-pmls/pmls-caffe/blob/master/models/bvlc_alexnet/solver.prototxt). The training script and PS settings are provided [here](https://github.com/sailing-pmls/pmls-caffe/blob/master/examples/imagenet/train_imagenet.sh). 
 
 ### Throughput
-The following figure shows Poseidon's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
+The following figure shows PMLS-Caffe's speedup of throughput when training AlexNet using different settings of staleness values and number of nodes. When using 1 node, the performance of the original Caffe is reported. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
 
 <img src="https://farm1.staticflickr.com/655/23652620546_735317807d_b.jpg" height="300"> 
 
 ### Convergence
 
-On our cluster, when training AlexNet with 8 nodes, Poseidon takes only 1 day to converge (compared to 5 - 7 days on the single machine Caffe), and achieves 56.5% top-1 accuracy on the validation set. 
+On our cluster, when training AlexNet with 8 nodes, PMLS-Caffe takes only 1 day to converge (compared to 5 - 7 days on the single machine Caffe), and achieves 56.5% top-1 accuracy on the validation set. 
 
 The following figures show how the validation error decreases along with training time and iterations. When using 1 node, the performance of the original Caffe is reported.
 
@@ -28,16 +27,16 @@ The following figures show how the validation error decreases along with trainin
 
 * **Environment**: The throughput is measured on a distributed GPU cluster, every node of which is equipped with one K20 GPU card and 40 Gigabit Ethernet (GbE). Training data are partitioned and saved on local HDD of each node. CuDNN-R2 is enabled. 
 
-* **Setting**: See the net [prototxt](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/train_test.prototxt) and [solver](https://github.com/petuum/poseidon/blob/master/models/bvlc_googlenet/quick_solver.prototxt). The training script and PS settings are provided [here](https://github.com/petuum/poseidon/blob/master/examples/googlenet/train_googlenet.sh). 
+* **Setting**: See the net [prototxt](https://github.com/sailing-pmls/pmls-caffe/blob/master/models/bvlc_googlenet/train_test.prototxt) and [solver](https://github.com/sailing-pmls/pmls-caffe/blob/master/models/bvlc_googlenet/quick_solver.prototxt). The training script and PS settings are provided [here](https://github.com/sailing-pmls/pmls-caffe/blob/master/examples/googlenet/train_googlenet.sh). 
 
 ### Throughput
-The following figure shows Poseidon's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
+The following figure shows PMLS-Caffe's speedup of throughput when training GoogLeNet using different settings of staleness values and number of nodes, compared to single machine Caffe. The throughput is evaluated with cuDNN R2 and CUDA 6.5.
 
 <img src="https://farm1.staticflickr.com/568/23652620196_1bd337102f_b.jpg" height="300">
 
 ### Convergence
 
-When training GoogLeNet with 8 nodes, Poseidon takes less than 48 hours to achieve 50% top-1 accuracy, and less than 75 hours to achieves 57% top-1 accuracy, and finally achieve 67.1% top-1 accuracy, enjoys about 4 times speedup compared to single machine Caffe, which usually takes 15- 20 days to converge, as shown in the following figures. 
+When training GoogLeNet with 8 nodes, PMLS-Caffe takes less than 48 hours to achieve 50% top-1 accuracy, and less than 75 hours to achieves 57% top-1 accuracy, and finally achieve 67.1% top-1 accuracy, enjoys about 4 times speedup compared to single machine Caffe, which usually takes 15- 20 days to converge, as shown in the following figures. 
 
 <img src="https://farm6.staticflickr.com/5632/23224763069_3f5ca5c4e1_b.jpg" height="300">
 
@@ -55,14 +54,14 @@ The following table compares our result to those of previous work on ImageNet 22
  
 | Framework|Data (train/test)| # machines/cores| Time | Train accuracy | Test accuracy|
 | :---:|:---:| :---:|:---:|:---:| :---:|
-| _Poseidon_  | 7.1M / 7.1M | 8 / 8 GPUs | 3 days  | 41% | 23.7% |
+| _PMLS-Caffe_  | 7.1M / 7.1M | 8 / 8 GPUs | 3 days  | 41% | 23.7% |
 | _Adam_ | 7.1M / 7.1M | 62 machines / ? | 10 days  | N/A | 29.8% |
 | _Le et al., w/ pretrain_ | 7.1M+10M unlabeled images / 7.1M| 1000 / 16000 cores  | 3 days | N/A | 15.8% |
 | _MxNet_ | 14.2M / No test | 1 / 4 GPUs | 8.5 days | 37.19% | N/A |
 
 <!---
 Note that at this point complete fair comparison between different framework is not possible because the experiment protocol of ImageNet 22K is not standardized, all the source codes are not fully available yet, and large variations exist in system configurations, models, and implementation details.
-However, it is clear that Poseidon achieves a competitive test accuracy 23.7% with the state-of-the-arts with shorter training time and less machine resources.
+However, it is clear that PMLS-Caffe achieves a competitive test accuracy 23.7% with the state-of-the-arts with shorter training time and less machine resources.
 Compared to Microsoft Adam, we only use 30% training time and 13% machines to achieve 23.7% accuracy with a same sized model.
 # Tips and Tricks
 1. As CNNs are highly non-convex. In most cases, we suggest to set the staleness value to 0.
