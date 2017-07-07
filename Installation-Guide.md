@@ -1,20 +1,20 @@
-# Poseidon Tutorial: Installation
+# PMLS-Caffe Tutorial: Installation
 <!---
 The Caffe app can be found in `bosen/app/caffe/`. From this point on, all instructions will assume you are in `bosen/app/caffe/`, and that you have **already completed the [[Petuum setup instructions|Installation]]**.
 -->
 
 ## Pre-requisites
-We have tested Poseidon on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
+We have tested PMLS-Caffe on GCC v4.7, v4.8, CUDA v6.5 and v7.5, cuDNN v2 and v3. If you are having trouble compiling, please try using CUDA v7.5 and cuDNN v3.
 
 **Note: Some users may encounter an issue involving the Boost library and the CUDA 7.0 compiler, which produces compile errors in .cuo files. We are working on fixing this issue.**
 
 ## Installation Procedures
-Download Poseidon by running the following commands:
+Download PMLS-Caffe by running the following commands:
 
-    git clone https://github.com/petuum/poseidon.git
-    cd poseidon
+    git clone https://github.com/sailing-pmls/pmls-caffe.git
+    cd pmls-caffe
 
-Install third party pre-requisites - run the following commands under the poseidon directory:
+Install third party pre-requisites - run the following commands under the pmls-caffe directory:
 
     sudo apt-get -y install g++ make python-dev libxml2-dev libxslt-dev git zlibc zlib1g zlib1g-dev libbz2-1.0 libbz2-dev
     git clone https://github.com/petuum/third_party.git
@@ -63,4 +63,4 @@ If the machines do not have a shared filesystem, you need to upload your public 
 
 **Note:** Password-less authentication can fail if `~/.ssh/authorized_keys` does not have the correct permissions. To fix this, run `chmod 600 ~/.ssh/authorized_keys`.
 
-Now you are ready, you may refer to the [setup guide](https://github.com/petuum/poseidon/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) or the [performance report](https://github.com/petuum/poseidon/wiki/performance_report) for the next step. 
+Now you are ready, you may refer to the [setup guide](https://github.com/sailing-pmls/pmls-caffe/wiki/Setup-Guide:-Distributed-Learning-of-Neural-Networks) or the [performance report](https://github.com/sailing-pmls/pmls-caffe/wiki/performance_report) for the next step. 
