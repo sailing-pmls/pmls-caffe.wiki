@@ -7,5 +7,5 @@
     * Distributed and multi-GPU support
     * More optimization on communication and scheduling
     * More advanced features in DL
-* **December 2015**: Poseidon 
-    * Refactor into a standalone repository as Poseidon
+* **December 2015**: PMLS-Caffe
+    * Refactor into a standalone repository as PMLS-Caffe
